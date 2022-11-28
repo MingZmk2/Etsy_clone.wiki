@@ -26,3 +26,6 @@
 
 
 ## 7. Production README (12/15/22 0.5 day)
+
+## Bonus Feature:
+- Add categories for products
