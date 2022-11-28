@@ -1,6 +1,6 @@
 Welcome to the Etsy_clone wiki!
 
-Etsy Live (no link as of yet)
+Etsy - NameTBD
 
 - [MVP List](https://github.com/MingZmk2/Etsy_clone/wiki/mvp-list)
 - [Schema](https://github.com/MingZmk2/Etsy_clone/wiki/schema)
