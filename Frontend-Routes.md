@@ -1,0 +1,17 @@
+* `/`
+    * `Splash`
+* `/login`
+    * `SessionForm`
+* `/register`
+    * `SessionForm`
+* `/users/:userId`
+    * `UserProfileShow`
+* `/products`
+    * `ProductsIndex`
+* `/search`
+    * `SearchResults`
+* `/products/:productId`
+    * `ProductShow`
+    * `ProductsReviewForm`
+* `/cart`
+    * `CartProductsIndex`
