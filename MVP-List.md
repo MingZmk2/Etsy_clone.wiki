@@ -7,7 +7,7 @@
 - Functionality to allow a demo user login without having to sign up for an account for testing purposes.
 - Functionality to have a user not be able to use certain features without logging in
 
-## 3. Product Listings (12/05/22 - 3 days)
+## 3. Product Listings (CRUD Feature) (12/05/22 - 3 days)
 - Show the product listing for all items. Users can view product listings whether they are logged in or logged out.
 - Each product listing will have the product name, pictures, description, option to select the quantity, price detail, shipping option, item rating/review option, and purchase the item.
 
@@ -17,7 +17,7 @@
 - Users can also check out all the items in their cart.
 
  
-## 5. Comment/Reviews of the product (12/11/22 - 2 days)
+## 5. Comment/Reviews of the product (CRUD Feature) (12/11/22 - 2 days)
 - Functionality to add feedback to the product in the product listing page only when they are logged in.
 
 ## 6. Search for products(12/13/22 - 2 days)
