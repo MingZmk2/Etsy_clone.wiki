@@ -1,9 +1,9 @@
-Welcome to the Etsy_clone wiki!
+Welcome to the Etzy wiki!
 
 
-# Etsy Design Documents
+# Etzy Design Documents
 
-[Etsy Live]()
+[Etzy Live]()
 
 - [MVP List](https://github.com/MingZmk2/Etsy_clone/wiki/MVP-List)
 - [Database Schema](https://github.com/MingZmk2/Etsy_clone/wiki/Database-Schema)
