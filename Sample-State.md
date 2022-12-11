@@ -64,21 +64,21 @@
         reviews: {
                 5: {
                     id: 5,
-                    authorId: 2,
+                    reviewerId: 2,
                     productId: 18,
                     comment: "Very cool!",
                     rating: 4
                     },
                 64: {
                     id: 64,
-                    authorId: 46, 
+                    reviewerId: 46, 
                     productId: 54,
                     comment: "Was broken 😡",
                     rating: 2
                 },
                 28: {
                     id: 28,
-                    authorId: 72,
+                    reviewerId: 72,
                     productId: 32,
                     comment: "Excellent 👍 ",
                     rating: 5
