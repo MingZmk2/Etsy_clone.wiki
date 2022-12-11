@@ -4,19 +4,16 @@
         users: {
             1: {
                 id: 1,
-                username: "NightWing",
                 email: "DGrayson28@gmail.com",
                 firstName: "Richard"
                 },
             2: {
                 id: 2,
-                username: "CrimsonBlack",
                 email: "CrimsonBlackBro@hotmail.com",
                 firstName: "Bakugo"
                 },
             3: {
                 id: 3,
-                username: "DeadPool98",
                 email: "OffTheWallsDeadP@gmail.com",
                 firstName: "Terry"
                 }
