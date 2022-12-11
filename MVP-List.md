@@ -1,4 +1,4 @@
-## *NoNameTBD is an Etsy clone that allows users to browse and purchase items sold by people.
+## Etzy is an Etsy clone that allows users to browse and purchase items sold by people.
 
 ## 1. Hosting on Render 
 
