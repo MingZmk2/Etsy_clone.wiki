@@ -17,7 +17,7 @@
 - Users can also check out all the items in their cart.
 
  
-## 5. Comment/Reviews of the product (CRUD Feature) (12/11/22 - 2 days)
+## 5. Comment/Reviews of the product (12/11/22 - 2 days)
 - Functionality to add feedback to the product in the product listing page only when they are logged in.
 
 ## 6. Search for products(12/13/22 - 2 days)
